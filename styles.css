@@ -1,8 +1,12 @@
-section {
+#product-overview {
     background-color: coral;
 }
 
 h1 {
     color: blueviolet;
     font-family: "Roboto", sans-serif;
+}
+
+.section-title {
+    color: crimson;
 }
